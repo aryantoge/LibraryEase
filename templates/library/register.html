@@ -1,0 +1,1 @@
+{% extends 'library/base.html' %}{% block content %}<div class="auth wide"><h1>Join LibraryEase</h1><p>Create your student or faculty account.</p><form method="post">{% csrf_token %}{{form.as_p}}<button class="btn">Create account</button></form></div>{% endblock %}
