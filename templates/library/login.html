@@ -1,0 +1,1 @@
+{% extends 'library/base.html' %}{% block content %}<div class="auth"><h1>Welcome back</h1><p>Sign in to your library account.</p><form method="post">{% csrf_token %}{{form.as_p}}<button class="btn">Sign in</button></form><p>New here? <a href="{% url 'register' %}">Create an account</a></p></div>{% endblock %}
